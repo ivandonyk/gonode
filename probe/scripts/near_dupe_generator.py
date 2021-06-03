@@ -1,4 +1,5 @@
 # import the necessary packages
+import common.session
 import argparse
 import os
 from random import randrange
